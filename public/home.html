@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LyzerBot</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo"> LyzerBot</div>
+
+        <ul class="nav-links">
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#repo">GitHub</a></li>
+            <li><a href="#linkedin">LinkedIn</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>AI Career Preparation Platform</h1>
+
+        <p>
+            Analyze Resumes, GitHub Projects and LinkedIn Profiles
+            using AI-powered interview generation.
+        </p>
+
+        <a href="#resume" class="btn">
+            Get Started
+        </a>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat-card">
+        <h2>3</h2>
+        <p>AI Modules</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>10+</h2>
+        <p>Interview Questions</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>24/7</h2>
+        <p>Available</p>
+    </div>
+
+</section>
+
+<section class="features">
+
+    <h2>Features</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <h3>📄 Resume Analyzer</h3>
+            <p>Generate interview questions from resumes.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>💻 GitHub Analyzer</h3>
+            <p>Analyze repositories and create technical questions.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🔗 LinkedIn Analyzer</h3>
+            <p>Generate interview questions from LinkedIn PDFs.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="resume" class="upload-section">
+
+    <h2>Resume Analyzer</h2>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+
+        <div class="upload-box">
+
+            <input
+                type="file"
+                name="file"
+                required
+            >
+
+            <button type="submit">
+                Analyze Resume
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+<section id="repo" class="upload-section">
+
+    <h2>GitHub Repository Analyzer</h2>
+
+    <form onsubmit="analyzeRepo(event)">
+
+        <div class="repo-box">
+
+            <input
+                type="text"
+                name="repoUrl"
+                placeholder="https://github.com/user/repo"
+                required
+            >
+
+            <button type="submit">
+                Analyze Repository
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+<section id="linkedin" class="upload-section">
+
+    <h2>LinkedIn Profile Analyzer</h2>
+
+    <form
+        action="/linkedin"
+        method="POST"
+        enctype="multipart/form-data"
+    >
+
+        <div class="upload-box">
+
+            <input
+                type="file"
+                name="linkedinFile"
+                accept=".pdf"
+                required
+            >
+
+            <button type="submit">
+                Analyze Profile
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <p>© 2026 LyzerBot</p>
+
+</footer>
+
+<script src="/app.js"></script>
+
+</body>
+</html>
